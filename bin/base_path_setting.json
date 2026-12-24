@@ -1,0 +1,12 @@
+{
+    "project_root": "build/web-mobile",
+    "out_file": "build/playAd/index.html",
+    "index_html_path": "build/web-mobile/index.html",
+
+    "style_css": "/^style-mobile.[0-9a-fA-F]{6}.css%/",
+    "splash_path": "build/web-mobile/splash.png",
+    "setting_js_path": "build/web-mobile/src/settings.js",
+    "main_js_path": "build/web-mobile/main.js",
+    "ccjs_path": "build/web-mobile/cocos2d-js-min.js",
+    "physicsJs_path": "build/web-mobile/physics-min.js"
+}

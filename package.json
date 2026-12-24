@@ -1,0 +1,27 @@
+{
+  "name": "create_play_ad",
+  "version": "1.0.0",
+  "description": "创建可试玩广告, playad,加上跳转url可适配任意平台",
+  "author": "hej6666",
+  "main": "main.js",
+  "main-menu": {
+    "CreatePlayAd/open": {
+      "message": "create_play_ad:open"
+    }
+  },
+  "panel": {
+    "main": "panel/index.js",
+    "type": "dockable",
+    "title": "i18n:create_play_ad.openPanel",
+    "width": 1000,
+    "height": 1200
+  },
+  "dependencies": {
+    "playwright-core": "^1.61.1",
+    "terser": "^5.31.0"
+  },
+  "devDependencies": {
+    "typescript": "4.1.3"
+  },
+  "_storeId": "6220c47a536243f0c8f1908ddba733cd"
+}
